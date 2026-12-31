@@ -1,3 +1,6 @@
 h1{
-    color: blue;
+    color: rgba(82, 82, 224, 0.656);
+}
+p{
+    color: rgba(0, 0, 0, 0.8);
 }
